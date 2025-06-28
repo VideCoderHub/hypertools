@@ -1,70 +1,77 @@
-# Getting Started with Create React App
+## Hypertools - Token Factory Platform
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+### 🚀 Overview
 
-## Available Scripts
+Hypertools is a decentralized token factory platform that enables users to create, manage, and deploy custom ERC20 tokens with built-in fee mechanisms. Built on Ethereum, it provides a seamless interface for token creation and management with IPFS integration for metadata storage.
 
-In the project directory, you can run:
+### ✨ Features
 
-### `npm start`
+#### 🔧 Token Creation
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Easy Token Deployment: Create custom ERC20 tokens with just a few clicks
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Fee Mechanism: Built-in transfer fee system (configurable percentage)
 
-### `npm test`
+Metadata Support: Token logos, descriptions, and comprehensive metadata
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Gas-Efficient: Uses OpenZeppelin's Clone pattern for minimal deployment costs
 
-### `npm run build`
+#### 📱 Frontend Interface
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Modern React Application: Built with React 18 and TypeScript
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Wallet Integration: Web3Modal support for multiple wallet providers
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Responsive Design: Tailwind CSS for clean, responsive UI
 
-### `npm run eject`
+Real-time Updates: React Query for efficient data fetching and caching
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+#### 🗄️ Backend Infrastructure
+Smart Contract Factory: Deploys token clones from a template
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+IPFS Integration: Pinata service for decentralized file storage
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Token Registry: Track and discover all deployed tokens
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Owner Controls: Fee management and withdrawal capabilities
 
-## Learn More
+### Tech Stack
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+#### Frontend
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+React 18 with TypeScript
 
-### Code Splitting
+Tailwind CSS for styling
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+React Router DOM for navigation
 
-### Analyzing the Bundle Size
+React Query for state management
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Web3Modal for wallet connectivity
 
-### Making a Progressive Web App
+Wagmi & Viem for Ethereum interactions
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+#### Blockchain
 
-### Advanced Configuration
+Solidity 0.8.0+
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+OpenZeppelin Contracts
 
-### Deployment
+Ethers.js & Viem
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+#### Storage
 
-### `npm run build` fails to minify
+IPFS via Pinata for decentralized file storage
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+React Toastify for notifications
+
+### 📦 Installation
+#### Prerequisites
+
+Node.js 16+
+
+npm or yarn
+
+MetaMask or compatible Ethereum wallet
+
+Pinata account (for IPFS storage)
